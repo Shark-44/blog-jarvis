@@ -213,7 +213,6 @@ Oui j'affiche un dashboard user, ou la navigation doit être intituitive et sans
 
 ## Le reveil
 
-## Le réveil
 
 Après avoir fait de l'Echo Show 8 mon banc d'essai pour l'affichage et la voix, la suite logique s'est imposée : et si j'en faisais aussi un réveil intelligent ?
 
